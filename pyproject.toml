@@ -1,0 +1,8 @@
+[project]
+name = "xll"
+version = "0.0.1"
+description = ""
+requires-python = ">=3.14"
+dependencies = [
+    "ipython>=9.14.1",
+]

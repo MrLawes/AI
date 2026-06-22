@@ -1,0 +1,16 @@
+.DS_Store
+
+# virtual environment
+.venv/*
+uv.lock
+
+# pyCharm
+.idea
+
+# others
+/db.sqlite3
+/screenshot/
+/public/
+/data/
+
+__pycache__/
